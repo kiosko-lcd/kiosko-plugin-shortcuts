@@ -1,0 +1,529 @@
+{
+  "manifest": 1,
+  "id": "shortcuts",
+  "package": "kiosko-plugin-shortcuts",
+  "name": {
+    "en": "Shortcuts",
+    "es": "Atajos",
+    "de": "Kurzbefehle",
+    "zh-Hans": "快捷按钮",
+    "zh-Hant": "快捷按鈕"
+  },
+  "version": "0.1.0",
+  "description": {
+    "en": "Buttons on the screen that act on this computer: open an app, a file or a web page, run a command, control the music and the volume, mute the microphone, lock the screen. An old phone or tablet becomes a button pad. Nothing on the network.",
+    "es": "Botones en la pantalla que actúan en este ordenador: abrir una app, un archivo o una web, ejecutar una orden, controlar la música y el volumen, silenciar el micrófono, bloquear la pantalla. Un móvil o una tableta vieja se convierte en una botonera. Nada por la red.",
+    "de": "Tasten auf dem Bildschirm, die auf diesem Computer handeln: eine App, Datei oder Webseite öffnen, einen Befehl ausführen, Musik und Lautstärke steuern, das Mikrofon stummschalten, den Bildschirm sperren. Ein altes Handy oder Tablet wird zum Tastenfeld. Nichts übers Netz.",
+    "zh-Hans": "屏幕上的按钮，可在这台电脑上执行操作：打开应用、文件或网页，运行命令，控制音乐和音量，麦克风静音，锁定屏幕。旧手机或平板就能变成按键面板。不联网。",
+    "zh-Hant": "螢幕上的按鈕，可在這台電腦上執行動作：開啟應用程式、檔案或網頁，執行指令，控制音樂和音量，麥克風靜音，鎖定螢幕。舊手機或平板就能變成按鍵面板。不連網。"
+  },
+  "author": "Loksly",
+  "license": "MIT",
+  "homepage": "https://github.com/kiosko-lcd/kiosko-plugin-shortcuts#readme",
+  "repository": "https://github.com/kiosko-lcd/kiosko-plugin-shortcuts",
+  "icon": "keyboard",
+  "sdk": "^0.2.30",
+  "platforms": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "de",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "shortcuts",
+    "buttons",
+    "launcher",
+    "media",
+    "volume",
+    "microphone",
+    "lock",
+    "touch",
+    "macro"
+  ],
+  "permissions": {
+    "exec": [
+      "xdg-open",
+      "gio",
+      "gtk-launch",
+      "sh",
+      "playerctl",
+      "gdbus",
+      "wpctl",
+      "pactl",
+      "loginctl",
+      "xdg-screensaver",
+      "open",
+      "osascript",
+      "pmset",
+      "cmd.exe",
+      "rundll32.exe",
+      "powershell.exe",
+      "user"
+    ]
+  },
+  "riskyOptions": [
+    {
+      "path": "shortcuts/buttons: buttons[].target",
+      "risk": [
+        "exec"
+      ],
+      "secret": false
+    }
+  ],
+  "requires": [],
+  "capabilities": [
+    "touch"
+  ],
+  "kiosko": "0.2.24",
+  "optional": [],
+  "widgets": [
+    {
+      "type": "shortcuts/buttons",
+      "name": {
+        "en": "Shortcuts",
+        "es": "Atajos",
+        "de": "Kurzbefehle",
+        "zh-Hans": "快捷按钮",
+        "zh-Hant": "快捷按鈕"
+      },
+      "description": {
+        "en": "Buttons that act on this computer with a tap: open an app, a file or a web page, run a command, play and pause the music, change the volume, mute the microphone, lock the screen. Taps act only on screens set to Screens → Touch → Everything.",
+        "es": "Botones que actúan en este ordenador con un toque: abrir una app, un archivo o una web, ejecutar una orden, reproducir y pausar la música, cambiar el volumen, silenciar el micrófono, bloquear la pantalla. Los toques solo actúan en pantallas con Pantallas → Tacto → Todo.",
+        "de": "Tasten, die mit einem Tippen auf diesem Computer handeln: eine App, Datei oder Webseite öffnen, einen Befehl ausführen, Musik abspielen und pausieren, die Lautstärke ändern, das Mikrofon stummschalten, den Bildschirm sperren. Tippen wirkt nur auf Bildschirmen mit Bildschirme → Touch → Alles.",
+        "zh-Hans": "轻触即可在这台电脑上执行操作的按钮：打开应用、文件或网页，运行命令，播放和暂停音乐，调节音量，麦克风静音，锁定屏幕。只有设为“屏幕 → 触控 → 全部”的屏幕上，轻触才会执行操作。",
+        "zh-Hant": "輕觸即可在這台電腦上執行動作的按鈕：開啟應用程式、檔案或網頁，執行指令，播放和暫停音樂，調整音量，麥克風靜音，鎖定螢幕。只有設為「螢幕 → 觸控 → 全部」的螢幕上，輕觸才會執行動作。"
+      },
+      "icon": "keyboard",
+      "category": "productivity",
+      "tags": [
+        "shortcuts",
+        "buttons",
+        "launcher",
+        "media",
+        "volume",
+        "microphone",
+        "lock",
+        "touch",
+        "macro"
+      ],
+      "size": {
+        "min": {
+          "w": 120,
+          "h": 80
+        },
+        "preferred": {
+          "w": 480,
+          "h": 240
+        }
+      },
+      "chrome": "card",
+      "sources": [],
+      "options": {
+        "default": {
+          "buttons": [
+            {
+              "label": "",
+              "action": "previous",
+              "target": "",
+              "icon": "auto"
+            },
+            {
+              "label": "",
+              "action": "play-pause",
+              "target": "",
+              "icon": "auto"
+            },
+            {
+              "label": "",
+              "action": "next",
+              "target": "",
+              "icon": "auto"
+            },
+            {
+              "label": "",
+              "action": "mute",
+              "target": "",
+              "icon": "auto"
+            },
+            {
+              "label": "",
+              "action": "volume-down",
+              "target": "",
+              "icon": "auto"
+            },
+            {
+              "label": "",
+              "action": "volume-up",
+              "target": "",
+              "icon": "auto"
+            },
+            {
+              "label": "",
+              "action": "mic-mute",
+              "target": "",
+              "icon": "auto"
+            },
+            {
+              "label": "",
+              "action": "lock",
+              "target": "",
+              "icon": "auto"
+            }
+          ],
+          "columns": 0,
+          "labels": true
+        },
+        "x-ui": {},
+        "type": "object",
+        "properties": {
+          "buttons": {
+            "title": "Buttons",
+            "default": [
+              {
+                "label": "",
+                "action": "previous",
+                "target": "",
+                "icon": "auto"
+              },
+              {
+                "label": "",
+                "action": "play-pause",
+                "target": "",
+                "icon": "auto"
+              },
+              {
+                "label": "",
+                "action": "next",
+                "target": "",
+                "icon": "auto"
+              },
+              {
+                "label": "",
+                "action": "mute",
+                "target": "",
+                "icon": "auto"
+              },
+              {
+                "label": "",
+                "action": "volume-down",
+                "target": "",
+                "icon": "auto"
+              },
+              {
+                "label": "",
+                "action": "volume-up",
+                "target": "",
+                "icon": "auto"
+              },
+              {
+                "label": "",
+                "action": "mic-mute",
+                "target": "",
+                "icon": "auto"
+              },
+              {
+                "label": "",
+                "action": "lock",
+                "target": "",
+                "icon": "auto"
+              }
+            ],
+            "x-ui": {
+              "label": {
+                "en": "Buttons",
+                "es": "Botones",
+                "de": "Tasten",
+                "zh-Hans": "按钮",
+                "zh-Hant": "按鈕"
+              }
+            },
+            "type": "array",
+            "items": {
+              "default": {
+                "action": "open",
+                "target": "",
+                "label": "",
+                "icon": "auto"
+              },
+              "x-ui": {},
+              "type": "object",
+              "properties": {
+                "action": {
+                  "title": "Does",
+                  "default": "open",
+                  "x-ui": {
+                    "label": {
+                      "en": "Does",
+                      "es": "Hace",
+                      "de": "Macht",
+                      "zh-Hans": "操作",
+                      "zh-Hant": "動作"
+                    },
+                    "labels": {
+                      "open": {
+                        "en": "Open an app, file or web page",
+                        "es": "Abrir una app, un archivo o una web",
+                        "de": "App, Datei oder Webseite öffnen",
+                        "zh-Hans": "打开应用、文件或网页",
+                        "zh-Hant": "開啟應用程式、檔案或網頁"
+                      },
+                      "run": {
+                        "en": "Run a command",
+                        "es": "Ejecutar una orden",
+                        "de": "Befehl ausführen",
+                        "zh-Hans": "运行命令",
+                        "zh-Hant": "執行指令"
+                      },
+                      "play-pause": {
+                        "en": "Play / pause",
+                        "es": "Reproducir / pausa",
+                        "de": "Wiedergabe / Pause",
+                        "zh-Hans": "播放 / 暂停",
+                        "zh-Hant": "播放 / 暫停"
+                      },
+                      "previous": {
+                        "en": "Previous track",
+                        "es": "Pista anterior",
+                        "de": "Vorheriger Titel",
+                        "zh-Hans": "上一首",
+                        "zh-Hant": "上一首"
+                      },
+                      "next": {
+                        "en": "Next track",
+                        "es": "Pista siguiente",
+                        "de": "Nächster Titel",
+                        "zh-Hans": "下一首",
+                        "zh-Hant": "下一首"
+                      },
+                      "volume-down": {
+                        "en": "Volume down",
+                        "es": "Bajar el volumen",
+                        "de": "Leiser",
+                        "zh-Hans": "降低音量",
+                        "zh-Hant": "降低音量"
+                      },
+                      "volume-up": {
+                        "en": "Volume up",
+                        "es": "Subir el volumen",
+                        "de": "Lauter",
+                        "zh-Hans": "提高音量",
+                        "zh-Hant": "提高音量"
+                      },
+                      "mute": {
+                        "en": "Mute the sound",
+                        "es": "Silenciar el sonido",
+                        "de": "Ton stumm",
+                        "zh-Hans": "静音",
+                        "zh-Hant": "靜音"
+                      },
+                      "mic-mute": {
+                        "en": "Mute the microphone",
+                        "es": "Silenciar el micrófono",
+                        "de": "Mikrofon stumm",
+                        "zh-Hans": "麦克风静音",
+                        "zh-Hant": "麥克風靜音"
+                      },
+                      "lock": {
+                        "en": "Lock the computer",
+                        "es": "Bloquear el ordenador",
+                        "de": "Computer sperren",
+                        "zh-Hans": "锁定电脑",
+                        "zh-Hant": "鎖定電腦"
+                      }
+                    }
+                  },
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "run",
+                    "play-pause",
+                    "previous",
+                    "next",
+                    "volume-down",
+                    "volume-up",
+                    "mute",
+                    "mic-mute",
+                    "lock"
+                  ]
+                },
+                "target": {
+                  "title": "What to open or run",
+                  "description": "For \"Open\": an app (firefox, Calculator), a file or folder, or a web address. For \"Run\": a command line, run on this computer as you. Other actions don’t use it.",
+                  "default": "",
+                  "x-ui": {
+                    "label": {
+                      "en": "What to open or run",
+                      "es": "Qué abrir o ejecutar",
+                      "de": "Was öffnen oder ausführen",
+                      "zh-Hans": "要打开或运行的内容",
+                      "zh-Hant": "要開啟或執行的內容"
+                    },
+                    "help": {
+                      "en": "For \"Open\": an app (firefox, Calculator), a file or folder, or a web address. For \"Run\": a command line, run on this computer as you. Other actions don’t use it.",
+                      "es": "Para «Abrir»: una app (firefox, Calculadora), un archivo o carpeta, o una dirección web. Para «Ejecutar»: una línea de órdenes, que se ejecuta en este ordenador como tú. Las demás acciones no lo usan.",
+                      "de": "Für „Öffnen“: eine App (firefox, Rechner), eine Datei oder ein Ordner oder eine Webadresse. Für „Ausführen“: eine Befehlszeile, auf diesem Computer als du ausgeführt. Andere Aktionen nutzen es nicht.",
+                      "zh-Hans": "“打开”：应用（firefox、计算器）、文件或文件夹，或网址。“运行”：一行命令，以你的身份在这台电脑上运行。其他操作不使用此项。",
+                      "zh-Hant": "「開啟」：應用程式（firefox、小算盤）、檔案或資料夾，或網址。「執行」：一行指令，以你的身分在這台電腦上執行。其他動作不使用此項。"
+                    }
+                  },
+                  "x-risk": "exec",
+                  "type": "string",
+                  "maxLength": 500
+                },
+                "label": {
+                  "title": "Label",
+                  "description": "Empty: a short word for the action.",
+                  "default": "",
+                  "x-ui": {
+                    "label": {
+                      "en": "Label",
+                      "es": "Etiqueta",
+                      "de": "Beschriftung",
+                      "zh-Hans": "标签",
+                      "zh-Hant": "標籤"
+                    },
+                    "help": {
+                      "en": "Empty: a short word for the action.",
+                      "es": "Vacía: una palabra corta para la acción.",
+                      "de": "Leer: ein kurzes Wort für die Aktion.",
+                      "zh-Hans": "留空：使用操作的简短名称。",
+                      "zh-Hant": "留空：使用動作的簡短名稱。"
+                    }
+                  },
+                  "type": "string",
+                  "maxLength": 30
+                },
+                "icon": {
+                  "title": "Icon",
+                  "default": "auto",
+                  "x-ui": {
+                    "label": {
+                      "en": "Icon",
+                      "es": "Icono",
+                      "de": "Symbol",
+                      "zh-Hans": "图标",
+                      "zh-Hant": "圖示"
+                    }
+                  },
+                  "type": "string",
+                  "enum": [
+                    "auto",
+                    "play",
+                    "pause",
+                    "skip-forward",
+                    "skip-back",
+                    "volume-2",
+                    "volume-1",
+                    "volume-x",
+                    "mic",
+                    "mic-off",
+                    "lock",
+                    "terminal",
+                    "square-terminal",
+                    "globe",
+                    "folder",
+                    "app-window",
+                    "calculator",
+                    "monitor",
+                    "camera",
+                    "video",
+                    "headphones",
+                    "house",
+                    "zap",
+                    "power",
+                    "rocket",
+                    "code",
+                    "mail",
+                    "message-circle",
+                    "star",
+                    "bell",
+                    "coffee",
+                    "gamepad-2",
+                    "external-link",
+                    "file-text",
+                    "settings",
+                    "moon",
+                    "sun",
+                    "lightbulb",
+                    "circle-check",
+                    "circle-x",
+                    "keyboard"
+                  ]
+                }
+              }
+            },
+            "maxItems": 24
+          },
+          "columns": {
+            "title": "Columns",
+            "description": "0: as many as make the buttons squarest.",
+            "default": 0,
+            "x-ui": {
+              "label": {
+                "en": "Columns",
+                "es": "Columnas",
+                "de": "Spalten",
+                "zh-Hans": "列数",
+                "zh-Hant": "欄數"
+              },
+              "help": {
+                "en": "0: as many as make the buttons squarest.",
+                "es": "0: las que dejen los botones más cuadrados.",
+                "de": "0: so viele, dass die Tasten am quadratischsten werden.",
+                "zh-Hans": "0：让按钮最接近正方形的列数。",
+                "zh-Hant": "0：讓按鈕最接近正方形的欄數。"
+              }
+            },
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 8
+          },
+          "labels": {
+            "title": "Words under the icons",
+            "default": true,
+            "x-ui": {
+              "label": {
+                "en": "Words under the icons",
+                "es": "Palabras bajo los iconos",
+                "de": "Wörter unter den Symbolen",
+                "zh-Hans": "图标下显示文字",
+                "zh-Hant": "圖示下顯示文字"
+              }
+            },
+            "type": "boolean"
+          }
+        }
+      },
+      "screenshot": "docs/buttons.png",
+      "animated": false,
+      "urgent": false
+    }
+  ],
+  "sources": [],
+  "interludes": [],
+  "templates": [],
+  "support": {
+    "issues": "https://github.com/kiosko-lcd/kiosko-plugin-shortcuts/issues",
+    "docs": "https://github.com/kiosko-lcd/kiosko-plugin-shortcuts#readme"
+  },
+  "resources": {
+    "memoryMb": 30,
+    "cpu": "low",
+    "note": {
+      "en": "Nothing runs until a button is tapped; then a small system program does the action and ends.",
+      "es": "Nada corre hasta que se toca un botón; entonces un pequeño programa del sistema hace la acción y termina.",
+      "de": "Nichts läuft, bis eine Taste angetippt wird; dann erledigt ein kleines Systemprogramm die Aktion und endet.",
+      "zh-Hans": "在按下按钮之前不运行任何东西；按下后由一个系统小程序完成操作并退出。",
+      "zh-Hant": "在按下按鈕之前不執行任何東西；按下後由一個系統小程式完成動作並結束。"
+    }
+  }
+}

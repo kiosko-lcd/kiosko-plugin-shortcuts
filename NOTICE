@@ -1,0 +1,17 @@
+kiosko-plugin-shortcuts
+Copyright (c) 2026 Loksly. MIT licence (see LICENSE).
+
+src/icon-paths.ts holds icon outlines from Lucide (https://lucide.dev),
+ISC licence:
+
+  Copyright (c) 2026 Lucide Icons and Contributors
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+The plugin contacts nothing on the network. Each button runs a program of
+the system (or one the user sets) only when it is tapped.
+
+Spotify is a trademark of Spotify AB; the plugin is not associated with it
+and names it only as a player it can control on macOS.
