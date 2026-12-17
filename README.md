@@ -64,7 +64,8 @@ What you open or run starts on its own and is left running; Kiosko doesn't wait 
 - **Unit tests**: every action on the three systems with a fake runner (which program, which arguments, what is tried next when one is missing, what a refusal says), Windows quoting (a `"` in what to open is refused), the microphone's volume kept and given back on macOS, the grid, which button a tap falls on and the gaps between them, what each answer says, and the widget painting inside its box.
 - **This computer (Linux, PipeWire)**: volume up and down, mute and the microphone toggled for real and left as they were; an app that doesn't exist answered *no app "…"*.
 - **A Kiosko 0.2.34 sandbox**, the plugin in its own process: taps through `POST /api/screens/<screen>/tap`; a *Run* button wrote its file, *Open* without a target said *Nothing set to do*, a volume button with no sound server answered with PipeWire's own words, and the same button on a screen left in **Navigate** ran nothing.
-- macOS and Windows: by the unit tests and CI only so far.
+- **Windows 10** (a virtual machine, Kiosko 0.2.34 from its installer, the plugin from npm), tapped through the API on a screen set to Everything: *Run* wrote its file, *Open* `notepad` opened Notepad, the volume, mute and play/pause keys were pressed without an error (the machine had no sound card to hear them), the microphone answered *Not on this system*, and *Lock* locked the session.
+- macOS: by the unit tests and CI only so far.
 
 ## Development
 
